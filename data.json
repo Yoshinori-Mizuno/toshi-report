@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28 14:07:44",
+  "generated_at": "2026-11-29 14:07:46",
   "records": [
     {
       "label": "一歩テック",
@@ -54,7 +54,7 @@
       "code": "03311182",
       "url": "https://finance.yahoo.co.jp/quote/03311182",
       "error": null,
-      "name": "03311182",
+      "name": "eMAXIS Slim国内株式(日経平均)",
       "date": "2026-11-27",
       "date_raw": "11/27",
       "price": "29,251",
@@ -134,7 +134,7 @@
       "code": "2244.T",
       "url": "https://finance.yahoo.co.jp/quote/2244.T",
       "error": null,
-      "name": "2244.T",
+      "name": "GX US テック・トップ20",
       "date": "2026-11-27",
       "date_raw": "11/27",
       "price": "3,336",
