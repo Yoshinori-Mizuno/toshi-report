@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19 14:07:15",
+  "generated_at": "2026-12-20 14:07:13",
   "records": [
     {
       "label": "一歩テック",
       "code": "04314243",
       "url": "https://finance.yahoo.co.jp/quote/04314243",
       "error": null,
-      "name": "一歩先いく US テック・トップ20インデックス",
+      "name": "04314243",
       "date": "2026-12-18",
       "date_raw": "12/18",
       "price": "19,250",
