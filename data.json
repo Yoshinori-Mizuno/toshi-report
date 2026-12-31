@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 14:07:13",
+  "generated_at": "2026-12-31 14:20:23",
   "records": [
     {
       "label": "一歩テック",
@@ -135,8 +135,8 @@
       "url": "https://finance.yahoo.co.jp/quote/2244.T",
       "error": null,
       "name": "GX US テック・トップ20",
-      "date": null,
-      "date_raw": "15:30",
+      "date": "2026-12-30",
+      "date_raw": "12/30",
       "price": "3,644",
       "price_value": 3644.0,
       "change": "-30",
@@ -202,8 +202,8 @@
       "url": "https://finance.yahoo.co.jp/quote/2243.T",
       "error": null,
       "name": "GX 半導体",
-      "date": null,
-      "date_raw": "15:30",
+      "date": "2026-12-30",
+      "date_raw": "12/30",
       "price": "3,748",
       "price_value": 3748.0,
       "change": "-53",
